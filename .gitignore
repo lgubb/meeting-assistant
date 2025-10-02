@@ -1,0 +1,27 @@
+# Secrets
+.env
+.envrc
+token.json
+lib/credentials.json
+
+# Local builds / outputs
+transcript.txt
+summary.txt
+summary.pdf
+error_claude.json
+test_meeting.mp3
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.python-version
+
+# Vercel / deployment
+.vercel
+
+# OS
+.DS_Store
+
+# Logs
+*.log
